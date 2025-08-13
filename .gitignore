@@ -1,0 +1,32 @@
+# Ignore auth credentials
+auth/
+!auth/.gitkeep  # Keep folder structure if needed
+
+# Ignore TLS certificates
+certs/
+!certs/.gitkeep
+
+# Ignore registry storage data
+data/
+
+# Ignore build artifacts
+*.tar
+*.log
+*.bak
+*.tmp
+
+# Ignore Docker build cache and intermediate files
+**/.dockerignore
+docker-compose.override.yml
+
+# Ignore environment files
+.env
+.env.*
+
+# macOS system files
+.DS_Store
+
+# Editor-specific
+.vscode/
+.idea/
+*.swp
